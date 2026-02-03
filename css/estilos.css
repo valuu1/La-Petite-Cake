@@ -1,0 +1,854 @@
+/* RESET*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*INDEX*/
+/* 1rem =  16px */
+/* header*/
+h1{
+    font-size: 2.8rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif  ;
+    margin-left: 1.5rem;
+    margin: 1.5rem;
+}
+
+.menu-principal{ /* imagen principal home*/
+    background-image: url(../img/fondo-rosa.png);
+    min-height: 130px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.menu{ /* items home, delicias, etc*/
+    list-style: none;
+    display: flex;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-top: 4%;
+    gap: 6rem;
+}
+
+.menu a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.menu a:hover{
+    opacity: 0.7;
+}
+
+/*main*/
+
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.8rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.parrafo-main{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.6rem;
+    text-align: center;
+    margin-top: 1rem;
+    color: grey;
+    
+}
+
+.imagenes-main{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    height: 550px;
+    transition: transform 0.4s ease;
+}
+
+
+/*footer*/
+
+.footer {
+    background-image: url(../img/fondo-rosa.png);
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding: 1rem 4rem 0.9rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    align-items: end;
+    gap: 2rem;
+    margin-top: 90px;
+}
+
+.footer nav {
+    margin-top: 0.6rem;
+    align-self: end;
+    justify-self: end;
+    margin-right: 40%;
+    transform: translateY(8px); /*mueve el menu en el eje Y sin afectar el conetenedor*/
+}
+
+/* MENÚ */
+.menu-footer {
+    list-style: none;
+    padding: 0;
+    align-items: center;
+}
+
+.menu-footer li {
+    margin-bottom: 2%;
+}
+
+.menu-footer a {
+    color: #000;
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.menu-footer a:hover {
+    opacity: 0.7;
+}
+
+/* CONTACTO */
+.pie h3 { /*titulo siguenos en redes*/
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 1rem;
+}
+
+.pie p { /*texto mail*/
+    font-size: 1rem;
+    color: #000;
+    margin-bottom: 0.4rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 2%;
+}
+
+.pie a { /*link instagram y facebook*/
+    font-size: 1rem;
+    color: #000;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.pie a {
+    text-decoration: none;
+}
+
+.pie a:hover {
+    opacity: 0.7;
+}
+
+/* LOGO */
+.logo-footer { 
+    text-align: right;
+    transform: translateY(-15px);
+}
+
+.logo-footer h2 {
+    font-size: 2.8rem;
+    letter-spacing: 3px;
+}
+
+
+
+/* COPYRIGHT */
+.derechos {
+    grid-column: 1 / -1; /* ocupa todo el ancho */
+    border-top: 1px solid #333;
+    margin-top: 1.2rem;
+    padding-top: 0.6rem;
+    font-size: 0.75rem;
+    color: #777;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+/*CATERING & EVENTOS*/
+
+/*header*/
+
+.menu-catering{ /* imagen principal catering y eventos*/
+    background-image: url(../img/fondo-rosa.png);
+    min-height: 130px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+/*main*/
+.contacto-form{ /* contenedor formulario */
+    max-width: 450px;   
+    transform: translateY(45px);  
+    margin: 0 auto;   /*  centrado */
+    padding: 2rem 2.5rem; /* espacio interno */
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.contacto-form h3{ /* título formulario */
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.contacto-form p{ /* subtítulo formulario */
+    text-align: center;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.contacto-form form{ /* formulario */
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contacto-form input{ /* campos de texto */
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+
+.contacto-form textarea{ /* área de texto */
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.contacto-form input:focus{ /* al hacer click dentro del input */
+    outline: none; /* saca el borde azul */
+    border-color: #e6a6bb;
+} 
+
+.contacto-form textarea:focus{ /* al hacer click dentro del textarea */
+    outline: none; 
+    border-color: #e6a6bb;
+}
+
+.contacto-form button{ /* botón enviar*/
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 999px;
+    border: none;
+    background: #fbbbd0dc;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease; /* animación */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.contacto-form button:hover{ /* botón enviar hover*/ 
+    background: #f6d2de;
+}
+
+
+/*footer*/
+
+
+/*DELICIAS*/
+
+
+/*header*/
+
+.menu-delicias{ /* imagen principal delicias*/
+    background-image: url(../img/fondo-rosa.png);
+    min-height: 130px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+
+/*main*/ /*grid*/
+
+.contenedor-grid {
+    display: grid;
+    gap: 2rem;
+
+grid-template-areas: /* dibujar la grilla*/
+    "titulo titulo"
+    "subtitulo subtitulo"
+
+    "torta-chocolate torta-red"
+    "torta-uno torta-dos"
+    "parrafo-uno parrafo-dos"
+
+    "torta-limon torta-rogel"
+    "torta-tres torta-cuatro"
+    "parrafo-tres parrafo-cuatro"
+    
+    "torta-pistacho  cheesecake"
+    "torta-cinco torta-seis"
+    "parrafo-cinco parrafo-seis"
+    
+    "torta-oreo torta-brownie"
+    "torta-siete torta-ocho"
+    "parrafo-siete parrafo-ocho";
+
+grid-template-columns: 
+    45% 45%; /* cantidad y ancho de cada columna */
+    justify-content: center;
+}
+
+/* imágenes */
+.contenedor-grid img {
+    width: 150%;
+    max-width: 400px;
+    height: auto;
+    justify-self: center;
+    margin-top: 8%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;  /* animacion imagen */
+}
+
+.contenedor-grid img:hover {
+    transform: scale(1.05); /* agranda la imagen al pasar el mouse */
+}
+
+/* ÁREAS */
+.titulo-grid { /* título principal*/
+    grid-area: titulo;
+    text-align: center;
+    font-size: 3.5rem;
+    margin: 7rem 0 0.4rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.subtitulo {
+    grid-area: subtitulo;
+    margin: -0.4rem 0 0.4rem;  /* lo pega al título */ /* margin top - margin right - margin bottom - margin left*/
+    text-align: center;
+    color: #444;
+    font-size: 1.8rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.torta-uno { /* título torta chocolate*/
+    grid-area: torta-uno; 
+    text-align: center; 
+    font-size: 2.2rem;
+}
+
+.torta-dos { /* título torta red velvet*/
+    grid-area: torta-dos; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-tres { /* título torta limón*/
+    grid-area: torta-tres; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-cuatro { /* título torta rogel*/
+    grid-area: torta-cuatro; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-cinco { /* título torta pistacho*/
+    grid-area: torta-cinco; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-seis { /* título cheesecake*/
+    grid-area: torta-seis; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-siete { /* título torta oreo*/
+    grid-area: torta-siete; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-ocho { /* título torta brownie*/
+    grid-area: torta-ocho; 
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.torta-chocolate { /*imagen torta chocolate*/
+    grid-area: torta-chocolate; 
+}
+
+.torta-red { /*imagen torta red velvet*/  
+    grid-area: torta-red; 
+}
+
+.torta-limon { /*imagen torta limón*/
+    grid-area: torta-limon;
+    justify-self: center;
+}
+
+.torta-rogel { /*imagen torta rogel*/
+    grid-area: torta-rogel; 
+}
+
+.torta-pistacho { /*imagen torta pistacho*/
+    grid-area: torta-pistacho; 
+}
+
+.cheesecake { /*imagen cheesecake*/
+    grid-area: cheesecake; 
+}
+
+.torta-oreo { /*imagen torta oreo*/
+    grid-area: torta-oreo; 
+}
+
+.torta-brownie { /*imagen torta brownie*/
+    grid-area: torta-brownie; 
+}
+
+.parrafo-uno{ /* descripción torta chocolate*/
+    grid-area: parrafo-uno; 
+    text-align: center;   
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.parrafo-dos{  /*  descripción torta red velvet*/
+    grid-area: parrafo-dos; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-tres{ /* descripción torta limón*/
+    grid-area: parrafo-tres; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-cuatro{ /* descripción torta rogel*/
+    grid-area: parrafo-cuatro; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-cinco{ /* descripción torta pistacho*/
+    grid-area: parrafo-cinco; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-seis{ /* descripción cheesecake*/
+    grid-area: parrafo-seis; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-siete{ /* descripción torta oreo*/
+    grid-area: parrafo-siete; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.parrafo-ocho{ /* descripción torta brownie*/
+    grid-area: parrafo-ocho; 
+    text-align: center;
+    max-width: 385px;   /* limita el ancho */
+    margin: 0 auto;    /* centra el bloque */
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.1rem;
+    color: #444;
+    top: -0.9rem;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+
+
+
+/*footer*/
+
+/*LOCALES*/
+/*header*/
+
+.menu-locales{ /* imagen principal locales*/
+    background-image: url(../img/fondo-rosa.png);
+    min-height: 130px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+/*main*/
+.contacto{
+    padding: 2rem 1rem; /* espacio arriba y abajo 2rem, izquierda y derecha 1rem */
+}
+
+.titulo-encontranos{
+    font-size: 2.4rem;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.local{ /* ubicación del local */
+    color: #8a8a8a;
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+
+.horario-contenedor{ /* contenedor del horario */
+    max-width: 900px;
+    margin: 0 auto 1.8rem;
+    padding: 16px 22px;
+    border-radius: 18px;
+    background: #FFE9F3; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06); /* sombra */
+    text-align: center;
+}
+
+.horario{ /* título horario */
+    margin: 0;
+    font-size: 1.1rem;
+    color: #000000;
+    transform: none; /* sacamos el translate */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.horario-detalle{ 
+    margin: 8px 0 0;
+    font-size: 1.05rem;
+    color: #4b3b40;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.horario-num{
+    font-weight: 600;
+    color: #3a2b2f;
+}
+
+
+.separador{ /* línea separadora */
+    width: 90px;
+    height: 4px;
+    background: #FFE9F3;
+    border-radius: 999px;
+    margin: 18px auto 28px;
+}
+
+.mapa{
+    display: flex;
+    justify-content: center;
+    margin-top: 0;    
+    margin-bottom: 3rem;
+    padding: 0 1rem;
+}
+
+.mapa iframe{ /*diseño del mapa */
+    width: min(920px, 100%);
+    height: 420px;
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 14px 35px rgba(0,0,0,0.12); /* sombra */
+}
+
+
+/*main*/
+/*footer*/
+
+/*SOBRE NOSOTROS*/
+/*header*/
+.menu-nosotros{ /* imagen principal sobre nosotros*/
+    background-image: url(../img/fondo-rosa.png);
+    min-height: 130px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+/*main*/
+
+.sobre{
+    padding: 3rem 1.5rem; /* espacio arriba y abajo 3rem, izquierda y derecha 1.5rem */
+}
+
+.sobre-titulo{
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 3rem;
+}
+
+
+.sobre-contenido{ /*contenedor grid*/
+    max-width: 1100px;      /* ancho “de página” */
+    margin: 0 auto;         /* centra el bloque en toda la página */
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.sobre-texto p{ /* párrafos sobre nosotros*/
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: #6f6f6f;
+    margin-bottom: 1.2rem;
+}
+
+.frase-destacada{ /* contenedor */
+    grid-column: 1 / -1;    /*  ocupa las 2 columnas */
+    width: min(900px, 92vw);/* franja centrada en la página */
+    margin: 1.5rem auto 0; /* centrado  */
+    padding: 25px 28px; /* espacio interno */
+    border-radius: 20px;
+    background: #FFE9F3;
+    box-shadow: 0 14px 32px rgba(0,0,0,0.08);
+    text-align: center;
+    transform: translateY(-20px);/* sube el recuadro */
+}
+
+.frase-destacada p{
+    margin: 0;   /* para que no corra el p */
+    color: #41393E;
+    font-weight: 600; /* un poco más grueso */
+    line-height: 1.5;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.local-img{ /* imagen del local */
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+    transform: translateY(70px);
+}
+
+.local-img:hover{
+    transform: translateY(65px); /* efecto hacia arriba al pasar el mouse */
+    transition: transform 0.3s ease; /* animación */
+}
+
+/*footer*/
+
+
+
+
+/*query para HOME*/
+
+@media (max-width: 768px){
+
+.menu-principal{
+    flex-direction: column;     /* logo arriba, menú abajo */
+    align-items: center;
+    justify-content: center;
+    min-height: auto;
+    padding: 1.2rem 1rem;
+    gap: 0.8rem;
+}
+
+h1{
+    margin: 0;
+    font-size: 2.2rem;         
+    text-align: center;
+}
+
+.menu{
+    margin-top: 0;            
+    padding: 0;
+    gap: 1.2rem;                /* menos separación */
+    flex-wrap: wrap;            /* que baje a otra línea si no entra */
+    justify-content: center;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.imagenes-main{
+    flex-direction: column;  /* imagen una debajo de la otra */
+    align-items: center;
+    height: auto;            /* para que no quede fijo */
+    gap: 1.5rem;
+}
+
+.imagenes-main img{
+    width: 90%;
+    max-width: 360px;        /* ajustá si querés más grande */
+    height: auto;
+}
+
+.footer{
+    grid-template-columns: 1fr; /* de 3 columnas a 1 */
+    padding: 2rem 1.2rem 1rem;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.footer nav{
+    justify-self: center;
+    align-self: center;
+    margin-right: 0;            /* saca el 40% */
+    transform: none;            /* saca el translate */
+    margin-top: 0;
+}
+
+.menu-footer{
+    align-items: center;
+}
+
+.logo-footer{
+    text-align: center;
+    transform: none;            /* saca el translate */
+}
+
+.logo-footer h2{
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+}
+
+.derechos{ 
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+}
+}
+
+
+/*query para CATERING & EVENTOS*/
+
+@media (max-width: 768px){
+
+  /* Header Catering */
+.menu-catering{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: auto;
+    padding: 1.2rem 1rem; /* más espacio lateral */
+    gap: 1rem;
+}
+
+  /* Formulario */
+.contacto-form{
+    max-width: 92%;        /* más ancho en celular */
+    transform: none;      /* saca el desplazamiento vertical */
+    margin: 2rem auto;    /* separa del header y centra */
+    padding: 1.8rem 1.6rem;
+}
+
+.contacto-form h3{
+    font-size: 1.4rem;
+}
+
+.contacto-form p{
+    font-size: 0.95rem;
+}
+
+.contacto-form input{
+    font-size: 1rem;
+    padding: 14px; /* más espacio interno */
+
+}
+.contacto-form textarea{
+    font-size: 1rem;
+    padding: 14px;
+}
+
+.contacto-form button{
+    width: 100%;          /* botón ancho completo */
+}
+}
+
+
+
+
